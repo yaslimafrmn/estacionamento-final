@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Estacionamento:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Estacionamento_jar</output-path>
+    <root id="archive" name="Estacionamento.jar">
+      <element id="module-output" name="Estacionamento" />
+    </root>
+  </artifact>
+</component>
